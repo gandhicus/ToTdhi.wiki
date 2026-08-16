@@ -27,4 +27,28 @@ The same proc cannot double; if you wear a ring with a proc twice, the proc will
 
 ## Resistances
 
-Grounded & Knockback resistance have been added to help reduce the effects of these (very strong) status effects
+Grounded & Knockback resistance have been added to help reduce the effects of these (very strong) status effects.
+
+# New Items
+
+As of now, there are `10` new UT items added into the game, mainly for early-midgame areas. There are no new weapons yet, as I will need to figure out some reliable way to calculate DPS to ensure they are balanced.
+
+On top of this, every item in the game (except for weapons) has been examined and reworked in some way. Empyrean's Guard has also been enabled in Mannah's drop table.
+
+# Waypoints
+
+<img src="Images/Waypoint.png" width="240">
+
+Waypoints have been added to the overworld. You can teleport to them by clicking on their icon in the minimap.
+
+The biomes that have waypoints include: **Weeping Wilderness**, **Desolate Dunes**, **Sanguine Shallows**, **Treacherous Tundra**, and **Perilous Peaks**.
+
+To see the exact coordinates of waypoints, you can use the /waypoints command in the chat.
+
+# Equipment Reworks
+
+Classes have had their armor slot reworked:
+
+- All classes (except Bladeweaver) can now equip Light Armor
+
+- Nomad, Lancer, Alchemist, and Brewer can now also equip Robes
