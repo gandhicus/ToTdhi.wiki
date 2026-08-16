@@ -10,6 +10,8 @@ Indeed, in this current day, ToT is best seen as a dated product. It has a limit
 
 With this being said, ToT has several unique features that were either slightly ahead of their time or haven't been seen since.
 
+<img src="https://github.com/gandhicus/ToTdhi/blob/main/Images/Valdok_Transform.gif" width="200">
+
 **Boss Health Bars:** ToT was the first realmlike to feature large health bars in the top-left corner of the screen to indicate boss health. Additionally, players can track what amount of the boss's health they personally damaged through a blue bar that grows as the player deals damage.
 
 **Vault:** ToT was the first realmlike to feature a vault that moreso resembles a Diablo-like stash, with one combined storage space instead of several smaller chests. Additionally, ToT's vault has sorting and searching features that are not quite as good as modern RotMG's--but are substantially better than Born Again's, which has no sorting options or search bar for its vault.
