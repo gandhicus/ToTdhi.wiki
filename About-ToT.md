@@ -1,6 +1,5 @@
 # What was ToT?
-
-<img src="Images/Mannah_Soul_Attack.gif" width="200">
+<img src="https://github.com/gandhicus/ToTdhi/blob/main/Images/Mannah_Soul_Attack.gif" width="200">
 
 Trials of Titan was a game created by Unnamed Studios (now Giant Blade Games), released on October 10th 2020 with testing running the summer before. It was shut down only a few months after a release, never receiving an official Steam release (only being available to beta testers). The reasons for closing included poor monetary gains, a lack of organization, a messy codebase, and a flawed server-client architecture that allowed rampant hacking (godmode being the most prominent hack due to damage logic being handled clientside).
 
