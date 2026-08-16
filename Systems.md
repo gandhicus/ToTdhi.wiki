@@ -18,7 +18,7 @@ The max stats are as follows:
 
 ## Ascension
 
-<img src="https://github.com/gandhicus/ToTdhi/blob/main/Images/AS.gif" width="200">
+<img src="https://github.com/gandhicus/ToTdhi/blob/main/Images/AS.gif" height="200">
 
 To ascend your stats, you must first collect scrolls from bosses.
 
