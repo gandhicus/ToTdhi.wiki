@@ -43,7 +43,7 @@ Waypoints have been added to the overworld. You can teleport to them by clicking
 
 The biomes that have waypoints include: **Weeping Wilderness**, **Desolate Dunes**, **Sanguine Shallows**, **Treacherous Tundra**, and **Perilous Peaks**.
 
-To see the exact coordinates of waypoints, you can use the /waypoints command in the chat.
+To see the exact coordinates of waypoints, you can use the `/waypoints` command in the chat.
 
 # Equipment Reworks
 
