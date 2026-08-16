@@ -34,6 +34,6 @@ To ascend your stats, you must first collect scrolls from bosses.
 
 After this, you may access the ascension table in the same instance you kill Mannah in the gate.
 
-Ascending a stat requires essence (the cost of which increases with each ascension) and the correlating scroll. You may ascend each stat 20 times.
+Ascending a stat requires essence (the cost of which increases with each ascension) and the correlating scroll. You may ascend each stat 15 times.
 
 Ascended stats display as blue; fully ascended stats are purple.
