@@ -1,5 +1,7 @@
 # What was ToT?
 
+<img src="Images/Mannah_Soul_Attack.gif" width="200">
+
 Trials of Titan was a game created by Unnamed Studios (now Giant Blade Games), released on October 10th 2020 with testing running the summer before. It was shut down only a few months after a release, never receiving an official Steam release (only being available to beta testers). The reasons for closing included poor monetary gains, a lack of organization, a messy codebase, and a flawed server-client architecture that allowed rampant hacking (godmode being the most prominent hack due to damage logic being handled clientside).
 
 Right after ToT, Unnamed Studios started work on what would become Born Again (then codenamed Project Ronin) which, although being similarly based upon Realm of the Mad God's (specifically "classic" RotMG's) design philosophy, made several improvements and innovations in the niche genre. This included improved itemization, new progression systems (most prominently, Blessings), and new item types (boots and tabi) which allowed every class to have a movement option that transformed how combat flowed.
