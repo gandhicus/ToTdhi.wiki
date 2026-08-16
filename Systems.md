@@ -7,10 +7,15 @@ You may use this menu up until level 120; when you reach this level, your stats 
 The max stats are as follows:
 
 **Speed:** 60
+
 **Attack:** 60
+
 **Defense:** 30
+
 **Vigor:** 40
+
 **MaxHealth:** 500 [50 points]
+
 ## Ascension
 
 
