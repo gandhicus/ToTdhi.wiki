@@ -21,7 +21,9 @@ Additionally, T5 rings and T9 armors can roll one random stat.
 Certain stats on items can also become stronger depending on the amount of a certain stat you have from equipped gear. For example, Ring of the Lonely Spirit gives you 3 Vigor for every 5 Attack from gear.
 ## Procs
 
-True Damage, Critical Strike, Block, and Absorption are able to trigger procs (True Damage and Critical Strike can only proc on the frame their shots land; additionally, Critical Strike damage and True Damage are able to stack together if they trigger on the same shot). These can either be set up to give you a flat amount of Rage or a temporary stat buff for a pre-determined amount of time. For example, upon a Critical Strike, Mezhier's Ring of Valor grants +20 Vigor for 5 seconds.
+True Damage, Critical Strike, Block, and Absorption are able to trigger procs (True Damage and Critical Strike can only proc on the frame their shots land; additionally, Critical Strike damage and True Damage are able to stack together if they trigger on the same shot).
+
+These can either be set up to give you a flat amount of Rage or a temporary stat buff for a pre-determined amount of time. For example, upon a Critical Strike, Mezhier's Ring of Valor grants +20 Vigor for 5 seconds.
 
 The same proc cannot double; if you wear a ring with a proc twice, the proc will not become twice as strong.
 
