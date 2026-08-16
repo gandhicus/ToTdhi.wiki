@@ -1,6 +1,7 @@
 # What was ToT?
 <img src="https://github.com/gandhicus/ToTdhi/blob/main/Images/Mannah_Soul_Attack.gif" width="200">
 
+
 Trials of Titan was a game created by Unnamed Studios (now Giant Blade Games), released on October 10th 2020 with testing running the summer before. It was shut down only a few months after a release, never receiving an official Steam release (only being available to beta testers). The reasons for closing included poor monetary gains, a lack of organization, a messy codebase, and a flawed server-client architecture that allowed rampant hacking (godmode being the most prominent hack due to damage logic being handled clientside).
 
 Right after ToT, Unnamed Studios started work on what would become Born Again (then codenamed Project Ronin) which, although being similarly based upon Realm of the Mad God's (specifically "classic" RotMG's) design philosophy, made several improvements and innovations in the niche genre. This included improved itemization, new progression systems (most prominently, Blessings), and new item types (boots and tabi) which allowed every class to have a movement option that transformed how combat flowed.
@@ -8,6 +9,7 @@ Right after ToT, Unnamed Studios started work on what would become Born Again (t
 Indeed, in this current day, ToT is best seen as a dated product. It has a limited amount of content, especially in the amount of dungeons and items, and has much less interesting boss fights, compared to modern RotMG and Born Again. On top of this, ToT is unfinished; what should've been the third Titan (Zornan) was never finished. A planned class, Sharpshooter--who had a unique weapon type, that being a crossbow--was also never finished. Additionally, classes only have access to one ability each, due to a skill tree-type system to allow ability customization similarly never seeing fruition.
 # Unique Features
 <img src="https://github.com/gandhicus/ToTdhi/blob/main/Images/Valdok_Transform.gif" width="200">
+
 
 With this being said, ToT has several unique features that were either slightly ahead of their time or haven't been seen since.
 
