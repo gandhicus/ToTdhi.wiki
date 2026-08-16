@@ -2,7 +2,7 @@
 
 In order to level up, you must collect essence from killing enemies. This allows you access to a level up menu (which will flash green when you have unspent essence) to level up your Speed, Attack, Defense, Vigor, and MaxHealth.
 
-You may use this menu up until level 120; when you reach this level, your stats are locked in. You cannot max every stat, so make sure that you are happy with your stat spread. You can use also type /respec to reset your level, though this does not refund spent essence.
+You may use this menu up until level 120; when you reach this level, your stats are locked in. You cannot max every stat, so make sure that you are happy with your stat spread. You can use also type `/respec` to reset your level, though this does not refund spent essence. *Currently this command is a little buggy, will examine, for now use with caution*
 
 The max stats are as follows:
 
