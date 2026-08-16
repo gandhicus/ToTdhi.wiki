@@ -37,7 +37,7 @@ On top of this, every item in the game (except for weapons) has been examined an
 
 # Waypoints
 
-<img src="https://github.com/gandhicus/ToTdhi/blob/main/Images/Waypoint.png" width="240">
+<img src="https://github.com/gandhicus/ToTdhi/blob/main/Images/Waypoint.png" width="200">
 
 Waypoints have been added to the overworld. You can teleport to them by clicking on their icon in the minimap.
 
