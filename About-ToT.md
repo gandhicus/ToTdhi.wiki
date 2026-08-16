@@ -7,10 +7,9 @@ Right after ToT, Unnamed Studios started work on what would become Born Again (t
 
 Indeed, in this current day, ToT is best seen as a dated product. It has a limited amount of content, especially in the amount of dungeons and items, and has much less interesting boss fights, compared to modern RotMG and Born Again. On top of this, ToT is unfinished; what should've been the third Titan (Zornan) was never finished. A planned class, Sharpshooter--who had a unique weapon type, that being a crossbow--was also never finished. Additionally, classes only have access to one ability each, due to a skill tree-type system to allow ability customization similarly never seeing fruition.
 # Unique Features
+<img src="https://github.com/gandhicus/ToTdhi/blob/main/Images/Valdok_Transform.gif" width="200">
 
 With this being said, ToT has several unique features that were either slightly ahead of their time or haven't been seen since.
-
-<img src="https://github.com/gandhicus/ToTdhi/blob/main/Images/Valdok_Transform.gif" width="200">
 
 **Boss Health Bars:** ToT was the first realmlike to feature large health bars in the top-left corner of the screen to indicate boss health. Additionally, players can track what amount of the boss's health they personally damaged through a blue bar that grows as the player deals damage.
 
