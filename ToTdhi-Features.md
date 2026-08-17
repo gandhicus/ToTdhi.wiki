@@ -74,3 +74,5 @@ ToTdhi is by no means finished, and there are several things that could be added
 **Ability Reworks/Customization:** There could be various approaches to make abilities feel more customizable. There could be additional stat scaling, some new item type that customizes how your ability work, a small menu to spend essence, etc.
 
 **Zornan:** Zornan was never added (in fact, he was never even started on). His absence isn't terribly felt, but adding his overworld fight and gate would be great, albeit a large commitment.
+
+**MaskTitan:** In the files, there is an .ase for a creepy, robotic looking titan sprite. Bringing this enemy back as a boss for an endgame dungeon could be interesting.
