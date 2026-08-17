@@ -23,7 +23,7 @@ With this being said, ToT has several unique features that were either slightly 
 
 **Abilities:** There is no ability slot in ToT. Each class has a predesigned ability on their space bar hotkey, but this is the only ability you're able to use.
 
-**Rage:** Partially due to an unconventional and oftentimes contradictory worldbuilding philosophy from the original developer that magic systems are difficult to manage and can get "out of hand" if included in a game, there is no conventional mana bar in ToT. Instead, each attack landed on an enemy gives you 1 Rage, which is the resource used for abilities.
+**Rage:** Partially due to a worldbuilding philosophy from the original developer that magic systems are difficult to manage and can get "out of hand" if included in a game, there is no conventional mana bar in ToT. Instead, individual weapon shot landed on an enemy gives you 1 Rage, which is the resource used for abilities.
 
 **Leveling:** Leveling works completely differently in ToT compared to, really, any game. Your level is only the sum of your stats. Instead of collecting traditional XP, you collect "essence" from enemies. Up until level 130, collecting certain thresholds of essence will give you 10 levels (or rather, +10 to your stats). From levels 120-220, you are able to use stat scrolls to boost stats. However, you are also able to use stat scrolls before this point to essentially decide your initial stat spread. Although stats technically have caps, you cannot use stat scrolls after level 190, meaning you can have diverse stat spreads on any class.
 
