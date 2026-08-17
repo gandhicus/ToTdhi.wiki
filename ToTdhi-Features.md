@@ -54,3 +54,23 @@ Classes have had their armor slot reworked:
 - All classes (except Bladeweaver) can now equip Light Armor
 
 - Nomad, Lancer, Alchemist, and Brewer can now also equip Robes
+
+# Todo List
+
+ToTdhi is by no means finished, and there are several things that could be added/changed:
+
+**Gate Balance:** Vanilla gate balance is a bit out of wack. They're extremely dense, which means a lot of time is spent clearing, which is very time-consuming and tedious solo. Additionally, bosses have quite a bit of HP, so some effort will need done taming these gates to make them a bit more enjoyable. For now, all that has been done about this is halving the density of Bubra Barrens, Valdok's Forge, and Dumir. Dumir enemies were also changed to be more spread out.
+
+**Class Balance:** Classes are definitely not balanced; there are certain classes with very weak abilities such as Lancer and Ranger who get completely outclassed by their counterparts, and elixirs feel underpowered. If you want the easiest experience, go with Nomad.
+
+**New UTs:** ToTdhi is planned to have many more UTs, including more UT weapons. These will add things to collect and can help smooth out progression as well.
+
+**Colored Modifiers:** Having all modifiers appear the same shade of yellow can be a little tiring when differentiating affixes at a glance, so adding more colors could give the game some pop.
+
+**New Consumables:** Not having your healing items scale as the game gets more difficult is a little annoying, so having new consumables to smooth out progression would be a good addition.
+
+**Advanced Dungeons:** A simple way to greatly increase the game's vertical progression would be to add advanced variants of each dungeon. These would be drastically harder with brand new loot (ideally not just the same items buffed), and likely start dropping from Mannah.
+
+**Ability Reworks/Customization:** There could be various approaches to make abilities feel more customizable. There could be additional stat scaling, some new item type that customizes how your ability work, a small menu to spend essence, etc.
+
+**Zornan:** Zornan was never added (in fact, he was never even started on). His absence isn't terribly felt, but adding his overworld fight and gate would be great, albeit a large commitment.
