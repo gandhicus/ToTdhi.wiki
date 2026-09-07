@@ -65,9 +65,92 @@ Grounded & Knockback resistance have been added to help reduce the effects of th
 
 # New Items
 
-As of now, there are `10` new UT items added into the game, mainly for early-midgame areas. There are no new weapons yet, as I will need to figure out some reliable way to calculate DPS to ensure they are balanced.
+As of now, there are ~30 new UT items added into the game, which includes items that existed in code but were never enabled. On top of this, every item in the game has been examined and reworked in some way.
 
-On top of this, every item in the game (except for weapons) has been examined and reworked in some way. Empyrean's Guard has also been enabled in Mannah's drop table.
+See this table for info on every UT:
+<details>
+<summary>Rare</summary>
+<table>
+<thead>
+<tr><th>Item</th><th>Slot</th><th>Stats</th><th>Damage</th><th>Scaling</th><th>Proc</th><th>Drop rate + enemies</th></tr>
+</thead>
+<tbody>
+<tr><td>Ceremonial Bow</td><td>Bow</td><td>4.8 RoF</td><td>49 - 91 (x2)</td><td>-</td><td>-</td><td>10% Rictorn<br>2% Scout of Rictorn</td></tr>
+<tr><td>Salt Water Elixir</td><td>Elixir</td><td>1.5 RoF</td><td>150 - 225</td><td>-</td><td>-</td><td>0.6% Body of the Hydra, Warrior Zebt, Zebt of Zornan</td></tr>
+<tr><td>Breastplate of Soulless Vigor</td><td>Heavy Armor</td><td>+20 MaxHealth<br>+2 Speed<br>+2 Attack<br>+18 Defense<br>+2 Vigor</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Chestplate of the Forest</td><td>Heavy Armor</td><td>+50 MaxHealth<br>+4 Vigor<br>+4 Defense</td><td>-</td><td>-</td><td>-</td><td>15% Rictorn<br>2% Mage of Rictorn</td></tr>
+<tr><td>Dumirian Kilt</td><td>Light Armor</td><td>+3 Attack<br>+11 Defense<br>+3% RoF</td><td>-</td><td>-</td><td>-</td><td>5% Dumirian Chief<br>0.5% Dumirian Warrior, Dumirian War Mammoth, Brittlebone</td></tr>
+<tr><td>Tunic of Soulless Wraith</td><td>Light Armor</td><td>+20 MaxHealth<br>+2 Speed<br>+2 Attack<br>+13 Defense<br>+2 Vigor</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Desert Rose</td><td>Ring</td><td>+3 Defense<br>+15% TrueDamage<br>+3% Block</td><td>-</td><td>-</td><td>-</td><td>10% Bhognin, Ancient Bone Worm</td></tr>
+<tr><td>Firefly</td><td>Ring</td><td>+2 Vigor<br>+2% RoF</td><td>-</td><td>-</td><td>-</td><td>8% Guardian Ape</td></tr>
+<tr><td>Quartz Ring</td><td>Ring</td><td>+4 Attack<br>+10% CritChance</td><td>-</td><td>-</td><td>-</td><td>10% Dune Snake</td></tr>
+<tr><td>Rage Ring</td><td>Ring</td><td>+50% RageGain</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Soulless Ring</td><td>Ring</td><td>+40 MaxHealth<br>+5 Speed<br>+5 Attack<br>+5 Defense<br>+5 Vigor</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Tear of Life</td><td>Ring</td><td>+2 Speed<br>+2 Vigor<br>+10% TrueDamage</td><td>-</td><td>-</td><td>-</td><td>8% Demon Brute, Forest Wanderer</td></tr>
+<tr><td>Cloak of Doom</td><td>Robe</td><td>+10 Defense<br>+5 Attack</td><td>-</td><td>Every 2 Speed, +1 Attack<br>Every 3 Speed, +1% Block</td><td>-</td><td>10% Grand Lich<br>0.5% Stranded Knight, Conjurer of Doom, Black Knight</td></tr>
+<tr><td>Robe of Soulless Rejuvenation</td><td>Robe</td><td>+20 MaxHealth<br>+2 Speed<br>+2 Attack<br>+6 Defense<br>+2 Vigor</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>Windward Cloak</td><td>Robe</td><td>+8 Defense<br>+5 Speed<br>+30 MaxHealth</td><td>-</td><td>-</td><td>-</td><td>5% Dune Snake, Bubra Mule, Skeletal Archer</td></tr>
+</tbody>
+</table>
+</details>
+<details>
+<summary>Mythic</summary>
+<table>
+<thead>
+<tr><th>Item</th><th>Slot</th><th>Stats</th><th>Damage</th><th>Scaling</th><th>Proc</th><th>Drop rate + enemies</th></tr>
+</thead>
+<tbody>
+<tr><td>Oda's Transcendent Longbow</td><td>Bow</td><td>-30% RageGain<br>3 RoF</td><td>120 - 145 (x3)</td><td>-</td><td>-</td><td>2% Oda</td></tr>
+<tr><td>Stormsong (Tehtman's Soulstring)</td><td>Bow</td><td>+10% TrueDamage<br>-15% RageGain<br>5 RoF</td><td>Projectile 1:<br>112 - 138<br>Projectile 2:<br>168 - 185</td><td>-</td><td>-</td><td>1.4% Mannah</td></tr>
+<tr><td>Bothmur's Zweihander</td><td>Claymore</td><td>2 RoF</td><td>Projectile 1:<br>400 - 520<br>Projectile 2:<br>200 - 400</td><td>-</td><td>-</td><td>2% Bothmur</td></tr>
+<tr><td>Mannah's Soul Crux</td><td>Claymore</td><td>2 RoF</td><td>416 - 496 (x2)</td><td>-</td><td>-</td><td>1.4% Mannah</td></tr>
+<tr><td>Elixir of Enigma</td><td>Elixir</td><td>0.8 RoF</td><td>700 - 925</td><td>-</td><td>-</td><td>1.4% Mannah</td></tr>
+<tr><td>Lifesource Chassis</td><td>Heavy Armor</td><td>+25 Vigor</td><td>-</td><td>Every 5 Attack, +1% Absorption</td><td>-</td><td>1.5% Valdok<br>1.5% Balun</td></tr>
+<tr><td>Shining Armor</td><td>Heavy Armor</td><td>+18 Defense<br>+4 Vigor</td><td>-</td><td>-</td><td>On TrueDamage (10s CD): +8% RoF for 6s</td><td>0.5% Orc Bladesman, Orc Warrior, Orc Bruiser, Worgle Rider, Orc Beastmaster<br>0.5% Freagun Axe Thrower, Freagun Bowman, Bhaling Swordsman, Bhaling Axeman, Jyorgin Mammoth, Jyorgin Warrior</td></tr>
+<tr><td>Valdok's Impervious Aegis</td><td>Heavy Armor</td><td>+24 Defense<br>+4 Attack<br>+20% CritChance<br>+15% CritDamage</td><td>-</td><td>-</td><td>-</td><td>2% Valdok</td></tr>
+<tr><td>Empyrean's Guard</td><td>Light Armor</td><td>+10 Defense<br>+6 Attack<br>+6 Speed<br>+5% RoF</td><td>-</td><td>-</td><td>-</td><td>0.7% Mannah, Royal Advisor</td></tr>
+<tr><td>Plague Hide</td><td>Light Armor</td><td>+13 Defense<br>+5% CritChance</td><td>-</td><td>Every 20 MaxHealth, +5% CritChance</td><td>-</td><td>0.5% Orc Bladesman, Orc Warrior, Orc Bruiser, Worgle Rider, Orc Beastmaster<br>0.5% Freagun Axe Thrower, Freagun Bowman, Bhaling Swordsman, Bhaling Axeman, Jyorgin Mammoth, Jyorgin Warrior</td></tr>
+<tr><td>Adorned Band</td><td>Ring</td><td>+4 Speed<br>+4 Attack<br>+2% Absorption</td><td>-</td><td>-</td><td>-</td><td>0.25% Balun, Beorn, Raeg, Yolma</td></tr>
+<tr><td>Aldrite's Gamble</td><td>Ring</td><td>Rolls: 3 rolls, max 2/stat; Attack 3-6, Defense 3-6, Vigor 3-6, Speed 3-6, MaxHealth 20-40, CritChance 5-12, TrueDamage 6-12, Block 2-5, Absorption 1-2</td><td>-</td><td>-</td><td>-</td><td>0.9% Valdok, Bothmur<br>0.25% Balun, Beorn, Raeg, Yolma<br>0.8% Mannah, Royal Advisor</td></tr>
+<tr><td>Arcus's Nimble Circlet</td><td>Ring</td><td>+5 Speed<br>+5% RoF</td><td>-</td><td>-</td><td>-</td><td>0.25% Balun, Beorn, Raeg, Yolma</td></tr>
+<tr><td>Band of Oceanic Radiance</td><td>Ring</td><td>+40 MaxHealth<br>+4 Vigor<br>+10% TrueDamage</td><td>-</td><td>-</td><td>On CriticalStrike (3s CD): +20% TrueDamage for 8s</td><td>3% Body of the Hydra</td></tr>
+<tr><td>Corrupted Skull of Mezhier</td><td>Ring</td><td>+2 Attack<br>+15% RageGain</td><td>-</td><td>-</td><td>-</td><td>2% Rictorn</td></tr>
+<tr><td>Mannah's Capstone</td><td>Ring</td><td>+30 MaxHealth<br>+3 Speed<br>+3 Attack<br>+3 Defense<br>+3 Vigor</td><td>-</td><td>-</td><td>-</td><td>2% Mannah</td></tr>
+<tr><td>Mezhier's Ring of Valor</td><td>Ring</td><td>+4 Attack<br>+4 Vigor</td><td>-</td><td>-</td><td>On CriticalStrike (8s CD): +20 Vigor for 5s</td><td>0.8% Mannah, Royal Advisor</td></tr>
+<tr><td>Ring of Sinful Beauty</td><td>Ring</td><td>-60 MaxHealth<br>+4 Attack<br>+4 Defense<br>+4 Vigor<br>+12% TrueDamage</td><td>-</td><td>-</td><td>-</td><td>2% Yolma</td></tr>
+<tr><td>Ring of Stalwart Vitality</td><td>Ring</td><td>+4 Defense<br>+4 Vigor<br>+5% Block</td><td>-</td><td>-</td><td>-</td><td>0.9% Valdok, Bothmur</td></tr>
+<tr><td>Ring of the Blood Moon</td><td>Ring</td><td>-5 Vigor<br>-3 Defense<br>+5 Attack<br>+15% CritDamage</td><td>-</td><td>-</td><td>On TrueDamage (5s CD): +20% CritChance for 5s</td><td>0.8% Mannah, Royal Advisor</td></tr>
+<tr><td>Ring of the Lonely Spirit</td><td>Ring</td><td>+4 Speed<br>+4 Defense<br>+4 Vigor</td><td>-</td><td>Every 5 Attack, +2 Vigor</td><td>-</td><td>0.25% Balun, Beorn, Raeg, Yolma</td></tr>
+<tr><td>Skyjewel</td><td>Ring</td><td>+10% TrueDamage<br>+5% RoF<br>-5% Block</td><td>-</td><td>Every 4 Speed, +2% RoF<br>Every 2 Speed, +2% TrueDamage</td><td>-</td><td>0.9% Valdok, Bothmur<br>0.25% Balun, Beorn, Raeg, Yolma<br>0.8% Mannah, Royal Advisor</td></tr>
+<tr><td>Studded Bangle</td><td>Ring</td><td>+40 MaxHealth<br>+15% TrueDamage</td><td>-</td><td>Every 1 Absorption, +5% TrueDamage</td><td>On TrueDamage (10s CD): +50% Block for 3s</td><td>0.9% Valdok, Bothmur<br>0.25% Balun, Beorn, Raeg, Yolma</td></tr>
+<tr><td>Tehtman's Brutal Band</td><td>Ring</td><td>+5 Attack<br>+5% RoF</td><td>-</td><td>-</td><td>-</td><td>0.9% Valdok, Bothmur</td></tr>
+<tr><td>Archmage's Sibylline Vestment</td><td>Robe</td><td>+7 Defense<br>+5 Attack<br>+5 Vigor<br>+3% Absorption</td><td>-</td><td>-</td><td>-</td><td>2% Balun</td></tr>
+<tr><td>Seafarer's Garb</td><td>Robe</td><td>+3 Defense<br>+50 MaxHealth<br>+5% CritChance<br>+50% GroundedRes</td><td>-</td><td>-</td><td>-</td><td>0.6% Warrior Zebt, Zebt of Zornan</td></tr>
+<tr><td>Mannah's Mop</td><td>Spear</td><td>2 RoF</td><td>60 - 210 (x4)</td><td>-</td><td>-</td><td>1.4% Mannah</td></tr>
+<tr><td>Raeg's Ethereal Spear</td><td>Spear</td><td>1.5 RoF</td><td>330 - 375 (x3)</td><td>-</td><td>-</td><td>2% Raeg</td></tr>
+<tr><td>Sword of Unknown</td><td>Sword</td><td>4 RoF</td><td>400 - 500</td><td>-</td><td>-</td><td>1.4% Mannah</td></tr>
+<tr><td>Thumbor</td><td>Sword</td><td>3 RoF</td><td>Projectile 1:<br>210 - 275<br>Projectile 2:<br>165 - 225</td><td>-</td><td>-</td><td>2% Balun</td></tr>
+</tbody>
+</table>
+</details>
+<details>
+<summary>Fabled</summary>
+<table>
+<thead>
+<tr><th>Item</th><th>Slot</th><th>Stats</th><th>Damage</th><th>Scaling</th><th>Proc</th><th>Drop rate + enemies</th></tr>
+</thead>
+<tbody>
+<tr><td>The Big Bang</td><td>Heavy Armor</td><td>+20 Defense<br>+5% Block</td><td>-</td><td>Every 10 TrueDamage, +2% Block</td><td>On CriticalStrike (20s CD): +50% Absorption for 5s</td><td>0.4% Mannah</td></tr>
+<tr><td>Dark Matter</td><td>Light Armor</td><td>-100 MaxHealth<br>+15% Block<br>+20% CritChance<br>+20% TrueDamage</td><td>-</td><td>-</td><td>-</td><td>0.4% Mannah</td></tr>
+<tr><td>The Malevolant Eye</td><td>Ring</td><td>+4 Speed<br>+40 MaxHealth<br>+4% RoF</td><td>-</td><td>Every 10 CritChance, +5% TrueDamage</td><td>On TrueDamage (10s CD): 3 tile AoE at Target, 400 dmg, DefenseMinus 30 for 5s</td><td>0.4% Mannah</td></tr>
+<tr><td>Sadder Star</td><td>Robe</td><td>+7 Defense<br>+5% CritChance<br>+5% Block</td><td>-</td><td>Every 20 MaxHealth, +1 Attack<br>Every 20 MaxHealth, +1% CritChance</td><td>-</td><td>0.4% Mannah</td></tr>
+</tbody>
+</table>
+</details>
+
+# Dungeon Keys
+
+Dungeon keys can be looted from gate bosses at a common rate, which open instances to gates.
 
 # Waypoints
 
