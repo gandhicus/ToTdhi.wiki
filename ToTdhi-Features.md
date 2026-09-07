@@ -83,7 +83,7 @@ See this table for info on every UT:
 <tr><td>Tunic of Soulless Wraith</td><td>Light Armor</td><td>+20 MaxHealth<br>+2 Speed<br>+2 Attack<br>+13 Defense<br>+2 Vigor</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr><td>Desert Rose</td><td>Ring</td><td>+3 Defense<br>+15% TrueDamage<br>+3% Block</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>10% Bhognin, Ancient Bone Worm</td></tr>
 <tr><td>Firefly</td><td>Ring</td><td>+2 Vigor<br>+2% RoF</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>8% Guardian Ape</td></tr>
-<tr><td>Quartz Ring</td><td>Ring</td><td>+4 Attack<br>+10% CritChance</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>10% Dune Snake</td></tr>
+<tr><td>Quartz Ring</td><td>Ring</td><td>+4 Attack<br>+10% CritChance</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>8% Dune Snake</td></tr>
 <tr><td>Tear of Life</td><td>Ring</td><td>+2 Speed<br>+2 Vigor<br>+10% TrueDamage</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>8% Demon Brute, Forest Wanderer</td></tr>
 <tr><td>Cloak of Doom</td><td>Robe</td><td>+10 Defense<br>+5 Attack</td><td>-</td><td>-</td><td>-</td><td>Every 2 Speed, +1 Attack<br>Every 3 Speed, +1% Block</td><td>-</td><td>10% Grand Lich<br>0.5% Stranded Knight, Conjurer of Doom, Black Knight</td></tr>
 <tr><td>Robe of Soulless Rejuvenation</td><td>Robe</td><td>+20 MaxHealth<br>+2 Speed<br>+2 Attack<br>+6 Defense<br>+2 Vigor</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
