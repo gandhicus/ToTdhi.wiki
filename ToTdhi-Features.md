@@ -177,3 +177,5 @@ ToTdhi is by no means finished, and there are several things that could be added
 **MaskTitan:** In the files, there is an .ase for a creepy, robotic looking titan sprite. Bringing this enemy back as a boss for an endgame dungeon could be interesting.
 
 **Beautifying:** ToT is overall a visually appealing game, but it can still sorely lack in detail, including but not limited to the variety of decor in the Nexus and Overworld, the detail of these decorations, setpiece variety, etc.
+
+**Souls Items:** Currently, there are only 3 items (technically 4 in files if you include Soulless Ring) purchasable by souls. As the decision to rework currency (making souls the only currency able to purchase things) already changed gameplay dramatically, pushing the game more towards a roguelike, a great way to expand on this would be adding more Rare and Mythic items in the nexus.
