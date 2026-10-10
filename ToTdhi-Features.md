@@ -10,7 +10,9 @@ ToTdhi introduces several new stats to make finding items much more exciting:
 
 - **Block Chance** + **Absorption Chance** [Absorption heals you for the damage you would have received]
 
-- **Rage Gain** (%) [Default rage gain for every shot landed is 1]
+- **Rage Gain** (%)
+
+- **Fortune** (%) [Increases drop rate of all items. In order for Fortune to apply, 90% of your damage contribution needs to come from the exact amount of Fortune]
 
 ## New Tiers
 
