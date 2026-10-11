@@ -26,7 +26,7 @@ Additionally, you unlock access to the Talisman slot, which introduces additiona
 
 <img src="https://github.com/gandhicus/ToTdhi/blob/main/Images/AS.gif" height="200">
 
-To ascend your stats, you must first collect scrolls from bosses.
+Once you reach level 140, you may ascend. To ascend your stats, you must first collect scrolls from bosses.
 
 Ascending increases on-equip stat bonuses by +7.5% per rank, with a max of +5 (+50 for HP) of each stat per item.
 
