@@ -42,6 +42,6 @@ Ascending increases on-equip stat bonuses by +7.5% per rank, with a max of +5 (+
 
 After this, you may access the ascension table in the same instance you kill Mannah in the gate.
 
-Ascending a stat requires essence (the cost of which increases with each ascension) and the correlating scroll. You may ascend each stat 10 times.
+Ascending a stat requires essence (the cost of which increases with each ascension) and the correlating scroll. You may ascend each stat 10 times, with the total scroll cost for each stat being 22.
 
 Ascended stats display as blue; fully ascended stats are purple.
