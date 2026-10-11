@@ -69,7 +69,7 @@ Grounded & Knockback resistance have been added to help reduce the effects of th
 
 # New Items
 
-As of now, there are ~30 new UT items added into the game, which includes items that existed in code but were never enabled. On top of this, every item in the game has been examined and reworked in some way.
+As of now, there are ~40 new UT items added into the game, which includes items that existed in code but were never enabled. On top of this, every item in the game has been examined and reworked in some way.
 
 See this table for info on every UT:
 <details>
