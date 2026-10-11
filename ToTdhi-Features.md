@@ -16,7 +16,7 @@ ToTdhi introduces several new stats to make finding items much more exciting:
 
 ## New Tiers
 
-UT gear has been separated into 3 tiers: Rare (green), Mythic (cyan), and Fabled (purple).
+UT gear has been separated into 4 tiers: Rare (green), Mythic (cyan), Fabled (purple), and Relic (orange).
 
 ## Stat Rolling
 
@@ -25,31 +25,32 @@ Modifiers on items can be set up to roll a random amount of a pool of stats.
 This is most predominantly seen in tiered items, as every tiered item has been updated to roll a range (generally -2/+-2) of their pre-determined stats. On top of this, tiered items can roll additional stats depending on their tier.
 
 See this table for what item can roll what:
-| Item | Rolls | Skip | Max/stat | Attack | Defense | Vigor | Speed | MaxHealth | CritChance | TrueDamage | Block | CritDamage | RateOfFire | Absorption | Fortune |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| Heavy T1–T4 | 0 | — | — | — | -2–2 always | — | — | — | — | — | — | — | — | — | — |
-| Heavy T5 | 1 | 35% | 1 | 1–3 | -2–2 always | -1–2 always | 1–3 | 10–20 | 2–5 | 2–5 | 1–3 | 3–7 | 1–2 | — | 2–5 |
-| Heavy T6 | 1 | 35% | 1 | 1–3 | -2–2 always | -2–2 always | 1–3 | 10–20 | 2–5 | 2–5 | 1–3 | 3–7 | 1–2 | — | 2–5 |
-| Heavy T7 | 2 | 35% | 1 | 1–3 | -2–2 always | -2–2 always | 1–3 | 10–25 | 2–6 | 2–6 | 1–4 | 3–9 | 1–2 | — | 2–7 |
-| Heavy T8 | 2 | 35% | 1 | 1–4 | -2–2 always | -2–2 always | 1–4 | 10–30 | 2–8 | 2–8 | 1–5 | 4–12 | 1–2 | — | 3–8 |
-| Heavy T9 | 3 | 35% | 1 | 2–5 | -2–2 always | -2–2 always | 2–5 | 20–45 | 4–12 | 4–12 | 2–7 | 6–16 | 1–3 | 1–3 | 4–9 |
-| Light T1 | 0 | — | — | — | -2–2 always | — | -1–2 always | — | — | — | — | — | — | — | — |
-| Light T2–T3 | 0 | — | — | — | -2–2 always | — | -2–2 always | — | — | — | — | — | — | — | — |
-| Light T4 | 0 | — | — | -1–2 always | -2–2 always | — | -2–2 always | — | — | — | — | — | — | — | — |
-| Light T5–T6 | 1 | 35% | 1 | -2–2 always | -2–2 always | 1–3 | -2–2 always | 10–20 | 2–5 | 2–5 | 1–3 | 3–7 | 1–2 | — | 2–5 |
-| Light T7 | 2 | 35% | 1 | -2–2 always | -2–2 always | 1–3 | -2–2 always | 10–25 | 2–6 | 2–6 | 1–4 | 3–9 | 1–2 | — | 2–7 |
-| Light T8 | 2 | 35% | 1 | -2–2 always | -2–2 always | 1–4 | -2–2 always | 10–30 | 2–8 | 2–8 | 1–5 | 4–12 | 1–2 | — | 3–8 |
-| Light T9 | 3 | 35% | 1 | -2–2 always | -2–2 always | 2–5 | -2–2 always | 20–45 | 4–12 | 4–12 | 2–7 | 6–16 | 1–3 | 1–3 | 4–9 |
-| Robe T1–T4 | 0 | — | — | -2–2 always | -2–2 always | — | — | — | — | — | — | — | — | — | — |
-| Robe T5–T6 | 1 | 35% | 1 | -2–2 always | -2–2 always | 1–3 | 1–3 | 10–20 | 2–5 | 2–5 | 1–3 | 3–7 | 1–2 | — | 2–5 |
-| Robe T7 | 2 | 35% | 1 | -2–2 always | -2–2 always | 1–3 | 1–3 | 10–25 | 2–6 | 2–6 | 1–4 | 3–9 | 1–2 | — | 2–7 |
-| Robe T8 | 2 | 35% | 1 | -2–2 always | -2–2 always | 1–4 | 1–4 | 10–30 | 2–8 | 2–8 | 1–5 | 4–12 | 1–2 | — | 3–8 |
-| Robe T9 | 3 | 35% | 1 | -2–2 always | -2–2 always | 2–5 | 2–5 | 20–45 | 4–12 | 4–12 | 2–7 | 6–16 | 1–3 | 1–3 | 4–9 |
+| Item | Rolls | Skip | Max/stat | Attack | Defense | Vigor | Speed | MaxHealth | CritChance | TrueDamage | Block | CritDamage | RateOfFire | Absorption | Fortune | RageGain |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Heavy T1–T4 | 0 | — | — | — | -2–2 always | — | — | — | — | — | — | — | — | — | — | — |
+| Heavy T5 | 1 | 35% | 1 | 1–3 | -2–2 always | -1–2 always | 1–3 | 10–20 | 2–5 | 2–5 | 1–3 | 3–7 | 1–2 | — | 2–5 | — |
+| Heavy T6 | 1 | 35% | 1 | 1–3 | -2–2 always | -2–2 always | 1–3 | 10–20 | 2–5 | 2–5 | 1–3 | 3–7 | 1–2 | — | 2–5 | — |
+| Heavy T7 | 2 | 35% | 1 | 1–3 | -2–2 always | -2–2 always | 1–3 | 10–25 | 2–6 | 2–6 | 1–4 | 3–9 | 1–2 | — | 2–7 | — |
+| Heavy T8 | 2 | 35% | 1 | 1–4 | -2–2 always | -2–2 always | 1–4 | 10–30 | 2–8 | 2–8 | 1–5 | 4–12 | 1–2 | — | 3–8 | — |
+| Heavy T9 | 3 | 35% | 1 | 2–5 | -2–2 always | -2–2 always | 2–5 | 20–45 | 4–12 | 4–12 | 2–7 | 6–16 | 1–3 | 1–3 | 4–9 | — |
+| Light T1 | 0 | — | — | — | -2–2 always | — | -1–2 always | — | — | — | — | — | — | — | — | — |
+| Light T2–T3 | 0 | — | — | — | -2–2 always | — | -2–2 always | — | — | — | — | — | — | — | — | — |
+| Light T4 | 0 | — | — | -1–2 always | -2–2 always | — | -2–2 always | — | — | — | — | — | — | — | — | — |
+| Light T5–T6 | 1 | 35% | 1 | -2–2 always | -2–2 always | 1–3 | -2–2 always | 10–20 | 2–5 | 2–5 | 1–3 | 3–7 | 1–2 | — | 2–5 | — |
+| Light T7 | 2 | 35% | 1 | -2–2 always | -2–2 always | 1–3 | -2–2 always | 10–25 | 2–6 | 2–6 | 1–4 | 3–9 | 1–2 | — | 2–7 | — |
+| Light T8 | 2 | 35% | 1 | -2–2 always | -2–2 always | 1–4 | -2–2 always | 10–30 | 2–8 | 2–8 | 1–5 | 4–12 | 1–2 | — | 3–8 | — |
+| Light T9 | 3 | 35% | 1 | -2–2 always | -2–2 always | 2–5 | -2–2 always | 20–45 | 4–12 | 4–12 | 2–7 | 6–16 | 1–3 | 1–3 | 4–9 | — |
+| Robe T1–T4 | 0 | — | — | -2–2 always | -2–2 always | — | — | — | — | — | — | — | — | — | — | — |
+| Robe T5–T6 | 1 | 35% | 1 | -2–2 always | -2–2 always | 1–3 | 1–3 | 10–20 | 2–5 | 2–5 | 1–3 | 3–7 | 1–2 | — | 2–5 | — |
+| Robe T7 | 2 | 35% | 1 | -2–2 always | -2–2 always | 1–3 | 1–3 | 10–25 | 2–6 | 2–6 | 1–4 | 3–9 | 1–2 | — | 2–7 | — |
+| Robe T8 | 2 | 35% | 1 | -2–2 always | -2–2 always | 1–4 | 1–4 | 10–30 | 2–8 | 2–8 | 1–5 | 4–12 | 1–2 | — | 3–8 | — |
+| Robe T9 | 3 | 35% | 1 | -2–2 always | -2–2 always | 2–5 | 2–5 | 20–45 | 4–12 | 4–12 | 2–7 | 6–16 | 1–3 | 1–3 | 4–9 | — |
 | Rings T1 | 0 | — | — | 0–1 always (matching ring) | 0–1 always (matching ring) | 0–1 always (matching ring) | 0–1 always (matching ring) | — | — | — | — | — | — | — | — |
-| Rings T2–T3 | 0 | — | — | -1–1 always (matching ring) | -1–1 always (matching ring) | -1–1 always (matching ring) | -1–1 always (matching ring) | — | — | — | — | — | — | — | — |
-| Rings T4 | 1 | 35% | 1 | -1–1 always (matching ring) / 1–2 (other rings) | -1–1 always (matching ring) / 1–2 (other rings) | -1–1 always (matching ring) / 1–2 (other rings) | -1–1 always (matching ring) / 1–2 (other rings) | 10–20 | 1–6 | 1–6 | 1–3 | 2–5 | 1–2 | — | 1–5 |
-| Rings T5 | 3 | 35% | 1 | -1–1 always (matching ring) / 1–3 (other rings) | -1–1 always (matching ring) / 1–3 (other rings) | -1–1 always (matching ring) / 1–3 (other rings) | -1–1 always (matching ring) / 1–3 (other rings) | 15–35 | 3–10 | 3–10 | 1–5 | 3–8 | 1–3 | 1–2 | 2–7 |
-| Aldrite's Gamble | 3 | 0% | 2 | 3–6 | 3–6 | 3–6 | 3–6 | 20–40 | 5–12 | 6–12 | 2–5 | — | — | 1–2 | 5–12 |
+| Rings T2 | 0 | — | — | -1–1 always (matching ring) | -1–1 always (matching ring) | -1–1 always (matching ring) | -1–1 always (matching ring) | — | — | — | — | — | — | — | — |
+| Rings T3 | 1 | 35% | 1 | -1–1 always (matching ring) / 1–2 (other rings) | -1–1 always (matching ring) / 1–2 (other rings) | -1–1 always (matching ring) / 1–2 (other rings) | -1–1 always (matching ring) / 1–2 (other rings) | 10–20 | 1–4 | 1–4 | 1–2 | 2–4 | 1–2 | — | 1–4 | — |
+| Rings T4 | 2 | 35% | 1 | -1–1 always (matching ring) / 1–2 (other rings) | -1–1 always (matching ring) / 1–2 (other rings) | -1–1 always (matching ring) / 1–2 (other rings) | -1–1 always (matching ring) / 1–2 (other rings) | 10–20 | 1–6 | 1–6 | 1–3 | 2–5 | 1–2 | — | 1–5 | — |
+| Rings T5 | 3 | 35% | 1 | -1–1 always (matching ring) / 1–3 (other rings) | -1–1 always (matching ring) / 1–3 (other rings) | -1–1 always (matching ring) / 1–3 (other rings) | -1–1 always (matching ring) / 1–3 (other rings) | 15–35 | 3–10 | 3–10 | 1–5 | 3–8 | 1–3 | 1–2 | 2–7 | — |
+| Aldrite's Gamble | 3 | 0% | 2 | 3–6 | 3–6 | 3–6 | 3–6 | 20–40 | 5–12 | 6–12 | 2–5 | 5–12 | — | 1–2 | 3–6 | 1–2 |
 
 ## Scaling
 
@@ -76,15 +77,15 @@ See this table for info on every UT:
 <table>
 <thead><tr><th>Item</th><th>Slot</th><th>Stats</th><th>Damage</th><th>Range</th><th>Radius</th><th>Scaling</th><th>Proc</th><th>Drop / source</th></tr></thead>
 <tbody>
-<tr><td>Blue Mirage</td><td>Sword</td><td>4 RoF</td><td>Projectile 1: 130–150 (x2)<br>Projectile 2: 50–200</td><td>Projectile 1: 3.5<br>Projectile 2: 5</td><td>—</td><td>—</td><td>—</td><td>3% Bhognin, Ancient Bone Worm</td></tr>
+<tr><td>Blue Mirage</td><td>Sword</td><td>4 RoF</td><td>Projectile 1: 130–150 (x2)<br>Projectile 2: 50–200</td><td>Projectile 1: 3.5<br>Projectile 2: 5</td><td>—</td><td>—</td><td>—</td><td>0.6% Barrens Golem, Barrens Iron Golem, Barren Tortoise, Ravine Raiding Shaman, Ravine Raiding Archer<br>3% Bhognin, Ancient Bone Worm</td></tr>
 <tr><td>Ceremonial Bow</td><td>Bow</td><td>4.6 RoF</td><td>37–91 (x2)</td><td>5.5</td><td>—</td><td>—</td><td>—</td><td>10% Rictorn<br>2% Scout of Rictorn</td></tr>
-<tr><td>Salt Water Elixir</td><td>Elixir</td><td>1.5 RoF</td><td>150–225</td><td>5</td><td>5</td><td>—</td><td>—</td><td>0.6% Body of the Hydra, Warrior Zebt, Zebt of Zornan</td></tr>
+<tr><td>Salt Water Elixir</td><td>Elixir</td><td>1.5 RoF</td><td>150–225</td><td>5</td><td>5</td><td>—</td><td>—</td><td>0.6% Warrior Zebt, Zebt of Zornan<br>3.5% Body of the Hydra</td></tr>
 <tr><td>Chestplate of the Forest</td><td>Heavy Armor</td><td>+50 MaxHealth<br>+4 Vigor<br>+4 Defense</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>10% Rictorn<br>2% Mage of Rictorn</td></tr>
 <tr><td>Dumirian Kilt</td><td>Light Armor</td><td>+3 Attack<br>+11 Defense<br>+3% RoF</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>5% Dumirian Chief<br>0.5% Dumirian Warrior, Dumirian War Mammoth, Brittlebone</td></tr>
-<tr><td>Seafarer's Garb</td><td>Robe</td><td>+5 Defense<br>+50 MaxHealth<br>+5% CritChance<br>+50% GroundedRes</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0.6% Warrior Zebt, Zebt of Zornan</td></tr>
+<tr><td>Seafarer's Garb</td><td>Robe</td><td>+5 Defense<br>+50 MaxHealth<br>+5% CritChance<br>+50% GroundedRes</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>0.6% Warrior Zebt, Zebt of Zornan<br>3.5% Body of the Hydra</td></tr>
 <tr><td>Cloak of Doom</td><td>Robe</td><td>+10 Defense<br>+5 Attack</td><td>—</td><td>—</td><td>—</td><td>Every 2 Speed, +1 Attack<br>Every 3 Speed, +1% Block</td><td>—</td><td>10% Grand Lich<br>0.5% Stranded Knight, Conjurer of Doom, Black Knight</td></tr>
 <tr><td>Windward Cloak</td><td>Robe</td><td>+8 Defense<br>+5 Speed<br>+30% KnockbackRes</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>4% Dune Snake, Bubra Mule<br>3.5% Bhognin, Ancient Bone Worm</td></tr>
-<tr><td>Firefly</td><td>Ring</td><td>+2 Vigor<br>+2% RoF</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>8% Guardian Ape<br>10% Rictorn (loot tier 3)<br>6% Rictorn (loot tier 10)</td></tr>
+<tr><td>Firefly</td><td>Ring</td><td>+2 Vigor<br>+2% RoF</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>6% Guardian Ape<br>10% Rictorn</td></tr>
 <tr><td>Quartz Ring</td><td>Ring</td><td>+3 Attack<br>+6% CritChance</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>8% Dune Snake<br>3.5% Bhognin, Ancient Bone Worm</td></tr>
 <tr><td>Tear of Life</td><td>Ring</td><td>+2 Speed<br>+2 Vigor<br>+10% TrueDamage</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>8% Demon Brute, Forest Wanderer</td></tr>
 </tbody>
