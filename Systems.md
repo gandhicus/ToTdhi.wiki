@@ -30,15 +30,15 @@ To ascend your stats, you must first collect scrolls from bosses.
 
 Ascending increases on-equip stat bonuses by +7.5% per rank, with a max of +5 (+50 for HP) of each stat per item.
 
-**Speed:** Scroll of Agility [best target farm: Bubra Barrens gate]
+**Speed:** Scroll of Agility *[best target farm: Bubra Barrens gate]*
 
-**Attack:** Scroll of Power [best target farm: Sanguine Shallows biome]
+**Attack:** Scroll of Power *[best target farm: Sanguine Shallows biome]*
 
-**Defense:** Scroll of Fortitude [best target farm: Valdok's Forge gate]
+**Defense:** Scroll of Fortitude *[best target farm: Valdok's Forge gate]*
 
-**Vigor:** Scroll of Stamina [best target farm: Dumir gate]
+**Vigor:** Scroll of Stamina *[best target farm: Dumir gate]*
 
-**MaxHealth:** Scroll of Life [best target farm: Mannah's Fortress gate]
+**MaxHealth:** Scroll of Life *[best target farm: Mannah's Fortress gate]*
 
 After this, you may access the ascension table in the same instance you kill Mannah in the gate.
 
