@@ -1,1 +1,1 @@
-<img src="https://github.com/gandhicus/ToTdhi/blob/main/Images/Fireside.gif" width="200">
+<img src="https://github.com/gandhicus/ToTdhi/blob/main/Images/Fireside.gif" width="160">
