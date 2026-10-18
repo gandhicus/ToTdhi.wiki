@@ -196,4 +196,6 @@ ToTdhi is by no means finished, and there are several things that could be added
 
 **MaskTitan:** In the files, there is an .ase for a creepy, robotic looking titan sprite. Bringing this enemy back as a boss for an endgame dungeon could be interesting.
 
+**Sharpshooter:** There is a class called "Sharpshooter" in the files that was supposed to yield crossbows, which was quite early in development, only really receiving animations and a few weapon sprites. Still, this was a completely planned class, even showing up on tooltips, which would be cool to see. Crossbows themselves could be very interesting as a sort of claymore equivalent for bows.
+
 **Beautifying:** ToT is overall a visually appealing game, but it can still sorely lack in detail, including but not limited to the variety of decor in the Nexus and Overworld, the detail of these decorations, setpiece variety, etc.
