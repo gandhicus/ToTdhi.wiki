@@ -4,7 +4,9 @@ _<p align="center">This guide will give you everything you need to conquer ToTdh
 
 ## Things to Know Before Playing
 
-* ToTdhi is _slow and punishing._ It's okay to die or struggle on your first few runs; just recoup and go further the next time.
+* ToTdhi is _slow and punishing._ This is an intentional part of the game, though some aspects of progression may become noticeably smoother with patches. As Juix said once, _"My goal for Trials of Titan is to create an immersive world for players to experience, find joy in, and discover the mysteries,"_ which is the philosophy this project also operates under.
+
+* It's okay to die or struggle on your first few runs; just recoup and go further the next time.
 
 * Start off by killing enemies in the beach; you may easily find yourself overwhelmed by meadows enemies. The Fireside Man is not lying when he says you'll find it easier on the beach, as the meadows are technically a whole biome level above where you start.
 
