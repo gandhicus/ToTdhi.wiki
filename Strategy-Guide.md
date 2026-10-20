@@ -4,7 +4,9 @@ _<p align="center">This guide will give you everything you need to conquer ToTdh
 
 ## Things to Know Before Playing
 
-* ToTdhi is _slow and punishing._ This is an intentional part of the game, though some aspects of progression may become noticeably smoother with patches. As Juix said once, _"My goal for Trials of Titan is to create an immersive world for players to experience, find joy in, and discover the mysteries,"_ which is the philosophy this project also operates under.
+* ToTdhi is _slow and punishing._ This is an intentional part of the game, though some aspects of progression may become noticeably smoother with patches. A decent way to think of this project's gameplay is as a RotMG and Diablo 1/2 (mostly Diablo 1) fusion.
+
+* As Juix said once, _"My goal for Trials of Titan is to create an immersive world for players to experience, find joy in, and discover the mysteries,"_ which is the philosophy this project also operates under.
 
 * It's okay to die or struggle on your first few runs; just recoup and go further the next time.
 
